@@ -91,11 +91,12 @@ const Hero = () => {
 
             <a
               href="/Shubham-Resume.pdf"
-              download="Shubham-Bhogal-Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
+              download="Shubham-Resume.pdf"
+              className="secondary-btn"
             >
-              <button className="secondary-btn">Download Resume</button>
+              Download Resume
             </a>
           </div>
 

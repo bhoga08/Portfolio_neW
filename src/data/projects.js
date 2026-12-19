@@ -1,6 +1,7 @@
 import companyDNA from "../assets/images/companyDNA.png";
 import portfolio from "../assets/images/portfolio.png";
-import learnix from "../assets/images/Learnix.png"
+import learnix from "../assets/images/Learnix.png";
+import Snake from "../assets/images/Snake.png";
 
 const projects = [
   {
@@ -64,7 +65,7 @@ const projects = [
     description:
       "AI-powered knowledge management platform for seamless employee handovers.",
 
-    // image: companyDNA,
+    image: Snake,
 
     tech: ["React"],
 
