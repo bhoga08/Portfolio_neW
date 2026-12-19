@@ -89,7 +89,12 @@ const Hero = () => {
               <button className="primary-btn">View Projects</button>
             </Link>
 
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+            <a
+              href="/Shubham-Resume.pdf"
+              download="Shubham-Bhogal-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <button className="secondary-btn">Download Resume</button>
             </a>
           </div>
@@ -118,33 +123,31 @@ const Hero = () => {
         {/* ================= RIGHT ================= */}
 
         <motion.div
-  className="hero-image"
-  initial={{ opacity: 0, x: 80 }}
-  animate={{ opacity: 1, x: 0 }}
-  transition={{ duration: 0.8 }}
->
-  <div className="image-box">
-    <img src={heroImage} alt="Shubham Bhogal" />
+          className="hero-image"
+          initial={{ opacity: 0, x: 80 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          <div className="image-box">
+            <img src={heroImage} alt="Shubham Bhogal" />
 
-    <div className="tech react">
-      <FaReact />
-    </div>
+            <div className="tech react">
+              <FaReact />
+            </div>
 
-    <div className="tech node">
-      <FaNodeJs />
-    </div>
+            <div className="tech node">
+              <FaNodeJs />
+            </div>
 
-    <div className="tech mongo">
-      <SiMongodb />
-    </div>
+            <div className="tech mongo">
+              <SiMongodb />
+            </div>
 
-    <div className="tech express">
-      <SiExpress />
-    </div>
-  </div>
-
- 
-</motion.div>
+            <div className="tech express">
+              <SiExpress />
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
