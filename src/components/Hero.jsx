@@ -112,7 +112,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="https://linkedin.com/in/your-linkedin"
+              href="linkedin.com/in/shubham-bhogal-7b20a72ba/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bx2wUXgjURHm%2BkDkItg%2BUVw%3D%3D"
               target="_blank"
               rel="noopener noreferrer"
             >

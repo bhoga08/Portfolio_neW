@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-
 import Hero from "../components/Hero";
 import About from "./About";
 import Skills from "../components/Skills";
